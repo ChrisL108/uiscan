@@ -1,3 +1,3 @@
-# ai-mem (placeholder)
+# uiscan (placeholder)
 
-https://ai-mem.com
+https://uiscan.dev
